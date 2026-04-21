@@ -44,9 +44,7 @@ export function SiteHeader() {
           ))}
         </nav>
         <Button asChild size="lg" className="h-10 rounded-none px-6 text-sm">
-          <Link href="/#contact">
-            Request a Consultation
-          </Link>
+          <Link href="/site-assessment">Request a Consultation</Link>
         </Button>
       </Container>
     </header>
